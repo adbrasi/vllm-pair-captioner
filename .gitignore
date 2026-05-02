@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+models/
+*.zip
+dataset_zips/
+.processed-*.jsonl
+.booru-cache.json
+caption_status.json
+*.log
+run_logs/

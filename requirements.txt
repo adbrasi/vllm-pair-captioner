@@ -1,0 +1,14 @@
+# Cliente (batch_caption.py)
+openai>=1.50
+pillow>=10
+huggingface_hub>=0.20
+hf_xet
+tqdm
+
+# Servidor (vLLM) — instale separado seguindo o README, pois depende de CUDA
+# do host. Tipicamente:
+#   pip install --pre vllm --extra-index-url https://wheels.vllm.ai/nightly \
+#                          --extra-index-url https://download.pytorch.org/whl/nightly/cu130
+# vllm
+# torch
+# torchvision
